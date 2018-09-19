@@ -1,4 +1,5 @@
 ### master
-If you are working with Microprofile 1.3 use the `master` branch.
+Latest guide and code base live on `openliberty.io`
+
 ### microProfile-1.3
-If you are working with Microprofile 1.3, navigate to the `microProfile-1.3` branch.
+Guide and code base at the MicroProfile 1.3 level
